@@ -1,7 +1,9 @@
 build/env.sh go run build/ci.go install ./cmd/evm && ./build/bin/evm --code $(echo "60 08 60 00 61 2001 61 1001 c0" | sed -e 's/ //g') --debug --prestate ../solc-test/g.json  run
 
 the content of `../solc-test/g.json`:
-'''{
+
+'''
+{
         "config": {
                 "chainId": 1000,
                 "homesteadBlock": 0,
