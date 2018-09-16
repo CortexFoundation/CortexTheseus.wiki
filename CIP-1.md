@@ -1,4 +1,4 @@
-# Cortex Deterministic Deep Learning Inference Framework (The Framework)
+# Cortex Deterministic Deep Learning Inference Framework
 
 ## Abstract
 Simply put, the sole purpose of The Framework is to guarantee the execution of any compatible deep learning model is deterministic on any full node, while not downgrading performance or accuracy by too much.
