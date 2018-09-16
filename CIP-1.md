@@ -1,4 +1,12 @@
-# Cortex Deterministic Deep Learning Inference Framework (The Framework)
+---
+cip: 1
+title: Cortex Deterministic Deep Learning Inference Framework (The Framework)
+author: The Cortex Team
+type: Standards Track
+category: Core
+status: Pending
+created: 2018-09-16
+---
 
 ## Abstract
 Simply put, the sole purpose of The Framework is to guarantee the execution of any compatible deep learning model is deterministic on any full node, while not downgrading performance or accuracy by too much.
@@ -18,15 +26,25 @@ Parameter type:
 ```
 For basic operations:
 1. Convolutional layers
-```Conv1D, Conv2D, Conv3D(Not supported in testnet)```
+```
+Conv1D, Conv2D, Conv3D(Not supported in testnet)
+```
 2. Normalization Layers
-```BatchNorm(scale factors must be 2^k, k<0)```
+```
+BatchNorm(scale factors must be 2^k, k<0)
+```
 3. Non-Linear Activation Layers
-```ReLU, PReLU(p must be 2^k, k<0)```
+```
+ReLU, PReLU(p must be 2^k, k<0)
+```
 4. Fully Connected Layers
-```int32 output features```
+```
+int32 output features
+```
 5. Residual Network Configuration
-```In x + cf(x), c=1```
+```
+In x + cf(x), c=1
+```
 6. Model restraints
 ```
 Input image dimension less than 3 * 224 * 224
