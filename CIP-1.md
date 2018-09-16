@@ -13,7 +13,7 @@ Cortex replaces floating point numbers to integer in The Framework to eliminate 
 
 Under the new set of limitation, precision could downgrade for most models. Currently fine tuning is needed to train the new integer models to reduce precision loss. With 8-bit integer models we can have a compression rate of 25%.
 
-## Specification
+## Specification (FIXME)
 Parameter type:
 ```
 8-bit integer(`int8`)
@@ -40,7 +40,7 @@ int32 output features
 ```
 In x + cf(x), c=1
 ```
-6. Model constraints
+6. Model constraints (FIXME)
 ```
 Input image dimension less than 3 * 224 * 224 * 8-bit color
 Model depth <= 200 layers
@@ -51,7 +51,7 @@ Channel size <= 2048
 - Please use Conv1D and quantization instead of RNN-like structures, e.g. GRU/LSTM.  Total Accuracy will not be harmed in NLP/OCR practices.
 - Please use larger scale of residual structure instead of Concat Layers.
 
-## Roadmap
+## Roadmap (FIXME)
 - int2/int4 models
 - int8/int16 features
 - More models beyond images
