@@ -8,7 +8,9 @@ The deterministic condition formally translates into the following criteria:
 1.  Criteria-of-Closure: No external randomness should be introduced as input or in the runtime, software introduced or hardware introduced.
 2. Criteria-of-Invariance: Outcome of parallel procedures should be invariant of scheduling strategies.
 As far as we know, Criteria-of-Closure can easily be met,  because pseudo-randomness suffice in deep learning, which is deterministic in nature. Criteria-of-Invariance is non-trivial for most models and inference frameworks, because low-level parallelism can behave differently if the order of execution is different.
+
 Cortex replaces floating point numbers to integer in The Framework to eliminate randomness of floating point calculation errors in different hardware architectures. Furthermore, Cortex limits the width and depth for different type of neural network layer to eliminate overflow for intermediate results, therefore implementing Criteria-of-Invariance.
+
 Under the new set of limitation, precision could downgrade for most models. Currently fine tuning is needed to train the new integer models to reduce precision loss. With 8-bit integer models we can have a compression rate of 25%.
 
 ## Specification
