@@ -40,7 +40,7 @@ int32 output features
 ```
 In x + cf(x), c=1
 ```
-6. Model restraints
+6. Model constraints
 ```
 Input image dimension less than 3 * 224 * 224 * 8-bit color
 Model depth <= 200 layers
