@@ -1,12 +1,4 @@
----
-cip: 1
-title: Cortex Deterministic Deep Learning Inference Framework (The Framework)
-author: The Cortex Team
-type: Standards Track
-category: Core
-status: Pending
-created: 2018-09-16
----
+# Cortex Deterministic Deep Learning Inference Framework (The Framework)
 
 ## Abstract
 Simply put, the sole purpose of The Framework is to guarantee the execution of any compatible deep learning model is deterministic on any full node, while not downgrading performance or accuracy by too much.
