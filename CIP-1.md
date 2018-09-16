@@ -22,6 +22,7 @@ For basic operations:
 1. Convolutional layers
 ```
 Conv1D, Conv2D, Conv3D(Not supported in testnet)
+Kernel size * channel number < 2^16
 ```
 2. Normalization Layers
 ```
@@ -41,7 +42,7 @@ In x + cf(x), c=1
 ```
 6. Model restraints
 ```
-Input image dimension less than 3 * 224 * 224
+Input image dimension less than 3 * 224 * 224 * 8-bit color
 Model depth <= 200 layers
 Channel size <= 2048
 ```
