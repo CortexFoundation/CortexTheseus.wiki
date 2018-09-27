@@ -7,7 +7,7 @@ Simply put, the sole purpose of The Framework is to guarantee the execution of a
 The deterministic condition formally translates into the following criteria:
 
 1. `Criteria-of-Closure`: No external randomness should be introduced as input or in the runtime, software introduced or hardware introduced.
-2. `Criteria-of-Invariance`: Outcome of parallel procedures should be invariant of scheduling strategies.
+2. `Criteria-of-Invariance`: Output of parallel procedures should be invariant of scheduling strategies.
 
 As far as we know, `Criteria-of-Closure` can easily be met,  because pseudo-randomness suffice in deep learning, which is deterministic in nature. `Criteria-of-Invariance` is non-trivial for most models and inference frameworks, because low-level parallelism can behave differently if the order of execution is different.
 
