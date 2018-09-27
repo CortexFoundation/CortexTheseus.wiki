@@ -18,7 +18,7 @@ Under the new set of limitation, precision could downgrade for most models. Curr
 ## Specification
 Parameter type:
 ```
-8-bit integer(`int8`)
+8-bit integer(int8)
 ```
 For basic operations:
 1. Convolutional layers
