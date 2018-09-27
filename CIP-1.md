@@ -15,7 +15,7 @@ Cortex replaces floating point numbers to integer in The Framework to eliminate 
 
 Under the new set of limitation, precision could downgrade for most models. Currently fine tuning is needed to train the new integer models to reduce precision loss. With 8-bit integer models we can have a compression rate of 25%.
 
-## Specification (FIXME)
+## Specification
 Parameter type:
 ```
 8-bit integer(`int8`)
@@ -25,37 +25,43 @@ For basic operations:
 ```
 Conv1D, Conv2D, Conv3D(Not supported in testnet)
 Kernel size * channel number < 2^16
+int8 weights with int8 input
+int8 output features
+int32 intermediate results
 ```
 2. Normalization Layers
 ```
-BatchNorm(scale factors must be 2^k, k<0)
+BatchNorm(scale factors must be int8)
 ```
 3. Non-Linear Activation Layers
 ```
-ReLU, PReLU(p must be 2^k, k<0)
+ReLU, PReLU(p must be int8)
 ```
 4. Fully Connected Layers
 ```
-int32 output features
+int8 weights with int8 input
+int8 output features
+int32 intermediate results
 ```
 5. Residual Network Configuration
 ```
 In x + cf(x), c=1
 ```
-6. Model constraints (FIXME)
+6. Model constraints
 ```
 Input image dimension less than 3 * 224 * 224 * 8-bit color
 Model depth <= 200 layers
-Channel size <= 2048
+Channel size <= 4096
 ```
 
 ## Notes
 - Please use Conv1D and quantization instead of RNN-like structures, e.g. GRU/LSTM.  Total Accuracy will not be harmed in NLP/OCR practices.
-- Please use larger scale of residual structure instead of Concat Layers.
+- Please use wider or deeper residual structure and grouping instead of Concat Layers.
 
-## Roadmap (FIXME)
-- int2/int4 models
-- int8/int16 features
+## Roadmap
+- int4/int2 models for higher model compression rate
+- int8 models with less harm to model accuracy
+- int32/int16 activation for compatibility
 - More models beyond images
 
 ## References
